@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;Bai5_NgoaiviGPIO/Core/Src/bai1&apos; to &apos;bai1.c&apos;" description="Rename resource &apos;bai1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/bai1" name="bai1.c" stamp="1772016330742" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;Bai5_NgoaiviGPIO/Core/Src/bai2&apos; to &apos;bai2.c&apos;" description="Rename resource &apos;bai2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/bai2" name="bai2.c" stamp="1772016399229" updateReferences="true"/>
+</session>
